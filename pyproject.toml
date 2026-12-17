@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soft3d"
+version = "0.1.0"
+description = "A software 3D rasterizer with z-buffer and lighting."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Ciberespai Team", email = "noahv10fox@gmail.com" }]
+
+[project.scripts]
+soft3d = "soft3d.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
